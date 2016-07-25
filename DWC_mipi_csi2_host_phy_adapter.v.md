@@ -2,10 +2,11 @@
 这个模块的作用就是负责与外部的D-PHY进行对接.我们可以看到APB总线是个标准的接口,在mipi-csi2模块中将apb总线进行例化来访问其中的寄存器.
 同样的,如果外部的D-PHY给mipi-csi2的core提供时钟,则也需要实例化一个类似apb的模块.而我们的adapter就是这样的一个模块.其中的时钟rxbyteclkhs就类似apb总线中的pclk.
 
-模块的定义
+# 模块的定义
 
 module  DWC_mipi_csi2_host_phy_adapter(
- input    wire                       rxbyteclkhs,
+ input    wire                       rxbyteclkhs,                 
+
  input    wire                       rstz,
  input    wire [(`LANES*8-1): 0]     rxdatahs,
  input    wire [`LANES-1    : 0]     rxvalidhs,
