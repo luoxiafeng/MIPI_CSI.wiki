@@ -16,6 +16,12 @@ reg   [3:0]   iphy_enables;
 iphy_enables[`LANES-1:0] = 4'B0;
 iphy_enables[`LANES-1:0] = phy_enables[`LANES-1:0]; //这里就是将输入信号转存起来。
 
+3.定义start 信号
+wire  start;
+assign  start = |laneenable;  //根据小冉的说法，这个操作是对laneenable的所有的bit做或操作
+这里的含义就是，所有的lane，只要有一个lane处于使能的状态，start就为真。
+
+
 
 
 
