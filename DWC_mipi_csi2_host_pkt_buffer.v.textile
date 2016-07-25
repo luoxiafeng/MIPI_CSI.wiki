@@ -21,6 +21,14 @@ wire  start;
 assign  start = |laneenable;  //根据小冉的说法，这个操作是对laneenable的所有的bit做或操作
 这里的含义就是，所有的lane，只要有一个lane处于使能的状态，start就为真。
 
+4.定义一个时序逻辑，在laneclock的每一个上升沿都执行如下的代码：
+reg    [2:0]     clockcnt;
+（4.1）如果是复位信号，则clockcnt = 3'b0
+（4.2）如果不是复位信号，如果start为真：（A）如果clockcnt==4,则另clockcnt=1
+                                        （B）如果clockcnt不等于4，则clockcnt ++；
+（4.3）如果不是复位信号，如果start为假，clockcnt=0
+
+
 
 
 
