@@ -10,3 +10,19 @@ output   wire[7  : 0]                xbyte1l,
 output   reg                         header_en,
 output   wire                        worden
 );
+
+2.定义一个组合逻辑，组合逻辑的特点就是实时性不间断的。
+reg   [3:0]   iphy_enables;
+iphy_enables[`LANES-1:0] = 4'B0;
+iphy_enables[`LANES-1:0] = phy_enables[`LANES-1:0]; //这里就是将输入信号转存起来。
+
+
+
+
+
+
+
+
+
+
+
