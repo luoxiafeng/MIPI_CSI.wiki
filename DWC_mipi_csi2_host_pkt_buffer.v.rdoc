@@ -1,4 +1,5 @@
-= = 先看模块的信号定义
+= = 1先看模块的信号定义
+
 module   DWC_mipi_csi2_host_pkt_buffer(
 input    wire                        rstz,
 input    wire                        laneclock,
