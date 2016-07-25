@@ -29,7 +29,7 @@ reg  [`LANES-1:0]        r_errsotsynchs;
    stopstatedatad = { stopstatedatad[1:0] , stopstatedata//输入信号来自D-PHY}；
 (2) 给变量fstopstatedata赋值。这个变量的值只有两种情形，要么就是0，要么就是1.
    通过判断stopstatedatad 的高两个bit的值是否是2’b10，是就赋值为1，不是就赋值为0.这样，就可以获取D-PHY的错误信息了。
-(3) 遍历所有的LANE。注意，这里是在每一个rxbyteclkhs的上升沿，该循环都遍历一次。
+(3) 循环遍历所有的LANE，循环变量为i。注意，这里是在每一个rxbyteclkhs的上升沿，该循环都遍历一次。
     （3.1）如果fstopstatedata为1，则表示D-PHY数据有错误，则我们要把错误信息保存在寄存器中。
            for( i = 0 ; i < LANES; i ++ ){
                if( fstopstatedata )
@@ -38,6 +38,13 @@ reg  [`LANES-1:0]        r_errsotsynchs;
                   r_errsotsynchs[i] = 1; //表示有错误哦。
            }
     （3.2）返回最重要的两个信息：lanedata和laneenable状态。
+          如果rxvalid[i]为有效，切当前编号为i的lane没有错误，则返回数据。
+              lanedata[ (i+1)*8-1: i*8 ] = rxdatahs[(i+1)*8-1: i*8 ];
+              laneenable[i] = 1;
+          否则:
+              lanedata[ (i+1)*8-1: i*8 ] = 0;
+              laneenable[i] = 0;
+        
 
 
 
