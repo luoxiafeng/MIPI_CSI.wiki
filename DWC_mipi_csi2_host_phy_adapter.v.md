@@ -3,16 +3,17 @@
 同样的,如果外部的D-PHY给mipi-csi2的core提供时钟,则也需要实例化一个类似apb的模块.而我们的adapter就是这样的一个模块.其中的时钟rxbyteclkhs就类似apb总线中的pclk.
 
 # 模块的定义
-`module  DWC_mipi_csi2_host_phy_adapter(
- input    wire                       rxbyteclkhs,                 
- input    wire                       rstz,
- input    wire [(`LANES*8-1): 0]     rxdatahs,
- input    wire [`LANES-1    : 0]     rxvalidhs,
- input    wire [`LANES-1    : 0]     errsotsynchs,
- input    wire [`LANES-1    : 0]     stopstatedata,
- output   reg[(`LANES*8-1)  : 0]     lanedata,
- output   wire [`LANES-1    : 0]     laneenable,
-)`
+`module  DWC_mipi_csi2_host_phy_adapter(`
+ `input    wire                       rxbyteclkhs,                 `
+ `input    wire                       rstz,`
+ `input    wire [(`LANES*8-1): 0]     rxdatahs,`
+ `input    wire [`LANES-1    : 0]     rxvalidhs,`
+ `input    wire [`LANES-1    : 0]     errsotsynchs,`
+ `input    wire [`LANES-1    : 0]     stopstatedata,`
+ `output   reg[(`LANES*8-1)  : 0]     lanedata,`
+ `output   wire [`LANES-1    : 0]     laneenable,`
+`)`
+
 module  DWC_mipi_csi2_host_phy_adapter(
  input    wire                       rxbyteclkhs,                 
  input    wire                       rstz,
