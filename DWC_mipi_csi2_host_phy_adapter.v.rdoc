@@ -15,15 +15,21 @@ module  DWC_mipi_csi2_host_phy_adapter(
  output   reg[(`LANES*8-1)  : 0]     lanedata,
  output   wire [`LANES-1    : 0]     laneenable,
 )
+reg  [2:0]               stopstatedatad;
+reg                     fstopstatedata;
+reg  [`LANES-1:0]        r_errsotsynchs;
 从这个模块的信号来看，也就是说，mipi-csi的adapter适配器就是用来判断lane是否使能，如果使能则返回有效数据。如果没有使能，则返回的有限数据全部是0.很明显，一个lane的数据是8bit。
 
 = 3. 模块内部逻辑
 
 == 3.1 通过D-PHY传递过来的信号，stopstatedata来判断有没有错误。
 
-
-
-
+== 在rxbyteclkhs的每个上升沿或者复位的时候，都做如下重复的动作：
+(1) 给变量stopstatedatad赋值，而且复制的时候会根据输入信号stopstatedata来移位赋值。
+   stopstatedatad = { stopstatedatad[1:0] , stopstatedata//输入信号来自D-PHY}；
+(2) 给变量fstopstatedata赋值。这个变量的值只有两种情形，要么就是0，要么就是1.
+   通过判断stopstatedatad 的高两个bit的值是否是2’b10，是就赋值为1，不是就赋值为0.
+这样，就可以获取D-PHY的错误信息了。
 
 
 
