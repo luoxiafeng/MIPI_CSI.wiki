@@ -1,4 +1,4 @@
-# = = 1先看模块的信号定义
+我们先看模块的定义
 module   DWC_mipi_csi2_host_pkt_buffer(                                                                    
 input    wire                        rstz,
 input    wire                        laneclock,
@@ -10,4 +10,3 @@ output   wire[7  : 0]                xbyte1l,
 output   reg                         header_en,
 output   wire                        worden
 );
-
