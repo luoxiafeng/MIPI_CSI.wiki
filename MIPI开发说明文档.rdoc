@@ -4,3 +4,5 @@
 (2.1)每一个CSI-2 line包含如下的信息: 数据类型和虚拟通道的id号码.
 (2.2)每一个CSI-2 frame都被它的虚拟通道唯一标识。 
 (2.3)实际上，一个frame可以包含不同的lines，这些lines使用不同的数据类型。
+
+3.我们在看芯片手册的时候，经常会看到两个单词：asserted和deasserted。asserted的意思就是把信号变成active，deasserted的意思就是解除active状态，就是信号变为非active状态。
