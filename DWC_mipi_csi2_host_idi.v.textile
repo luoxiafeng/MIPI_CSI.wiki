@@ -40,6 +40,16 @@ DWC_mipi_csi2_host_err_msgr   u_err_msgr(
 DWC_mipi_csi2_host_prepare_outs  u_prepare_outs(
 );
 
-3. 信号描述 
+3. IDI模块描述 
 （3.1）IDI是一个32bit的synopsys专有的接口，用来在csi_data[31:0]信号上传递图像数据。
-（3.2）由于不止一个视频序列可以在CSI2-LINK上传输，与data_type[5:0]和virtual_channel[1:0]相关的额外的信息需要被提供。这个额外的信息由CSI-2 包头（packet header）提供。
+（3.2）由于不止一个视频序列可以在CSI2-LINK上传输，与data_type[5:0]和virtual_channel[1:0]相关的额外的信息需要被提供。这个额外的信息由CSI-2 包头（packet header）提供。而且在整个行传输的过程中，包头信息都保持有效。
+（3.3）定时精准的视频同步信号，被提供用来适当的图像重建，图像重建通过vvalid[3:0],hvalid[3:0],dvalid[3:0],其中信号的索引表示其所属的虚拟通道。
+
+4. IDI信号描述
+（4.1）header_en:1bit表示输出的header数据对于当前正在传输的packet而言是有效的，在整个packet传输过程中，这个信号都保持高。
+header数据包括：virtual_channel（虚拟通道）、data_type数据类型、word_count、和ecc
+（4.2）virtual_channel:2bit
+00:表示虚拟通道0
+01：表示虚拟通道1
+10：表示虚拟通道2
+11：表示虚拟通道3
