@@ -33,4 +33,9 @@ output wire [`CSI2_HOST_DATA_IDS_WIDTH-1:0] err_l_bndry_match,
 output wire [`CSI2_HOST_DATA_IDS_WIDTH-1:0] err_l_seq
 );
 
-!http://pan.baidu.com/s/1geLAi9l!
+然后这个模块就例化了两个模块。
+DWC_mipi_csi2_host_err_msgr   u_err_msgr(
+);
+
+DWC_mipi_csi2_host_prepare_outs  u_prepare_outs(
+);
