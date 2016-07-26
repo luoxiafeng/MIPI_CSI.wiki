@@ -68,3 +68,11 @@ header数据包括：virtual_channel（虚拟通道）、data_type数据类型�
 8bit的ecc校验码用来给包头packet header。
 （4.6）data_en：1bit
 表示新的载荷数据已经出现在输出信号（csi_data和bytes_en）上。如果这个信号生效，hader_en也会生效。这个信号当且仅当收到长包的时候会生效。
+（4.7）csi_data[31:0]:32bit
+负载数据输出，会根据CSI-2推荐的数据存储格式进行格式化输出。
+（4.8）bytes_en[1:0]:2bit
+表示在csi_data中有多少个字节是有效的。
+00：一个有效字节csi_data[7:0]
+01：两个有效字节csi_data[15:0]
+10：三个有效字节csi_data[23:0]
+11：四个有效字节csi_data[31:0]
