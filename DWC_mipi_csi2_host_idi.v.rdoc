@@ -1,0 +1,30 @@
+= = #1 Image Data Interface(IDI)
+
+模块的定义
+module  DWC_mipi_csi2_host_idi(
+input                                    csi2_resetn,
+input           [31 : 0]                 data,
+input  [`CSI2_HOST_DATA_IDS_WIDTH-1:0]   data_ids_static,
+input                                    err_crc,
+input                                    err_ecc_corrected,
+input                                    err_ecc_double,
+input                                    header_valid,
+input                                    payload_valid,
+input                                    rxbyteclkhs,
+input                                    sampledata,
+input                   [ 1 : 0]         valid_bytes,
+
+output wire             [31 : 0]         csi_data,
+output wire             [ 1 : 0]         bytes_en,
+output wire                              data_en,
+output wire             [ 3 : 0]         dvalid,
+output wire             [ 3 : 0]         hvalid,
+output wire             [ 3 : 0]         vvalid,
+output wire                              header_en,
+output wire             [ 5 : 0]         data_type,
+output wire             [ 1 : 0]         virtual_channel,
+output wire             [15 : 0]         word_count,
+output wire             [ 7 : 0]         ecc,
+output wire                              err_id,
+
+
