@@ -62,4 +62,9 @@ header数据包括：virtual_channel（虚拟通道）、data_type数据类型�
 0x28-0X2F: RAW数据
 0x30-0x37：用户定义的以字节为基础的数据
 0x38-0x3F：保留
-
+（4.4）word_count：16bit
+来自packet header的16bit的word count信息。这个信号表示字节的数量，在整个packet传输期间保持稳定。
+（4.5）ecc：8bit
+8bit的ecc校验码用来给包头packet header。
+（4.6）data_en：1bit
+表示新的载荷数据已经出现在输出信号（csi_data和bytes_en）上。如果这个信号生效，hader_en也会生效。这个信号当且仅当收到长包的时候会生效。
