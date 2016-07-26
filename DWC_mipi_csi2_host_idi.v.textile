@@ -76,3 +76,9 @@ header数据包括：virtual_channel（虚拟通道）、data_type数据类型�
 01：两个有效字节csi_data[15:0]
 10：三个有效字节csi_data[23:0]
 11：四个有效字节csi_data[31:0]
+（4.9）vvalid[3:0]：4bit
+当帧的起始被侦测到的时候，这个信号有效。当帧的结束被侦测到的时候，则这个信号失效。每一个虚拟通道都有一个有效信号。
+vvalid[0],表示访问vvalid信号的bit0：虚拟通道0的vvalid信号。
+vvalid[1],表示访问vvalid信号的bit1：虚拟通道1的vvalid信号。
+vvalid[2],表示访问vvalid信号的bit2：虚拟通道2的vvalid信号。
+vvalid[3],表示访问vvalid信号的bit3：虚拟通道3的vvalid信号。
