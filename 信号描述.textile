@@ -12,6 +12,6 @@ scanmode：将这个信号拉高表示将控制器配置成扫描链模式。将
 4.PPI信号（Phy-Protocal-Interface）phy协议接口信号
 带有D-PHY的接口clock lane遵循PPI协议。这个协议有4个信号，我们分别来描述这四个信号。
 （4.1）rxbyteclkhs：1bit
-高速接受字节信号。这个用来在高速接收时钟域同步PPI信号。这个时钟的频率是phy bit rate的1／8.这是一个输入信号，由D-PHY提供给ip core。
-我们的ip core电路模块中只是有一个与D-PHY对接的接口（PPI）。
+高速接受字节信号。这个用来在高速接收时钟域同步PPI信号。这个时钟的频率是phy bit rate的八分之一。这是一个输入信号，由D-PHY提供给ip core。我们的ip core电路模块中只是有一个与D-PHY对接的接口（PPI）。
+
 
