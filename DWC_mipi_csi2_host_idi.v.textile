@@ -89,8 +89,11 @@ hvalid[1],表示访问hvalid信号的bit1：虚拟通道1的hvalid信号。
 hvalid[2],表示访问hvalid信号的bit2：虚拟通道2的hvalid信号。
 hvalid[3],表示访问hvalid信号的bit3：虚拟通道3的hvalid信号。
 
-
-
+（4.11）当有有效数据可供使用的时候，dvalid[3:0]：4bit
+dvalid[0],表示访问dvalid信号的bit0：虚拟通道0的dvalid信号。
+dvalid[1],表示访问dvalid信号的bit1：虚拟通道1的dvalid信号。
+dvalid[2],表示访问dvalid信号的bit2：虚拟通道2的dvalid信号。
+dvalid[3],表示访问dvalid信号的bit3：虚拟通道3的dvalid信号。
 
 
 
