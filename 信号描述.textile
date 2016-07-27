@@ -32,11 +32,57 @@ bit0会先接受。数据会在rxbyteclkhs的上升沿被发送。
 （5.5）errsoths_0：1bit。
 表示发送的start信号错误。
 （5.6）errsotsynchs_0：1bit
-表示发送的
+表示发送的start同步信号错误。
+（5.7）erresc_0：1bit
+表示逃入错误。
 
+6.具有D-PHY data lane1的接口，且遵循PPI协议
+（6.1）rxdatahs_1[7:0]：8bit。高速接受数据。
+bit0会先接受。数据会在rxbyteclkhs的上升沿被发送。
+（6.2）rxvalidhs_1：1bit
+高速接收数据有效。表示lane模块正在从rxdatahs_0数据线传输有效数据到协议层。
+（6.3）rxulpsesc_1：1bit
+退出超级低功耗接收模式。这个信号处于激活状态则表示lane的模块已经进入了低功耗状态。在这个信号处于激活状态的时候，lane模块一直处于当前模式，直到检测到一个stop状态。
+（6.4）stopstatedata_1：1bit
+表示lane处于stop状态。这个信号与lane的PPI接口中的任何一个信号都不同步。
+（6.5）errsoths_1：1bit。
+表示发送的start信号错误。
+（6.6）errsotsynchs_1：1bit
+表示发送的start同步信号错误。
+（6.7）erresc_1：1bit
+表示逃入错误。
 
+7.具有D-PHY data lane2的接口，且遵循PPI协议
+（7.1）rxdatahs_2[7:0]：8bit。高速接受数据。
+bit0会先接受。数据会在rxbyteclkhs的上升沿被发送。
+（7.2）rxvalidhs_2：1bit
+高速接收数据有效。表示lane模块正在从rxdatahs_0数据线传输有效数据到协议层。
+（7.3）rxulpsesc_2：1bit
+退出超级低功耗接收模式。这个信号处于激活状态则表示lane的模块已经进入了低功耗状态。在这个信号处于激活状态的时候，lane模块一直处于当前模式，直到检测到一个stop状态。
+（7.4）stopstatedata_2：1bit
+表示lane处于stop状态。这个信号与lane的PPI接口中的任何一个信号都不同步。
+（7.5）errsoths_2：1bit。
+表示发送的start信号错误。
+（7.6）errsotsynchs_2：1bit
+表示发送的start同步信号错误。
+（7.7）erresc_2：1bit
+表示逃入错误。
 
-
+8.具有D-PHY data lane3的接口，且遵循PPI协议
+（8.1）rxdatahs_3[7:0]：8bit。高速接受数据。
+bit0会先接受。数据会在rxbyteclkhs的上升沿被发送。
+（8.2）rxvalidhs_3：1bit
+高速接收数据有效。表示lane模块正在从rxdatahs_0数据线传输有效数据到协议层。
+（8.3）rxulpsesc_3：1bit
+退出超级低功耗接收模式。这个信号处于激活状态则表示lane的模块已经进入了低功耗状态。在这个信号处于激活状态的时候，lane模块一直处于当前模式，直到检测到一个stop状态。
+（8.4）stopstatedata_3：1bit
+表示lane处于stop状态。这个信号与lane的PPI接口中的任何一个信号都不同步。
+（8.5）errsoths_3：1bit。
+表示发送的start信号错误。
+（8.6）errsotsynchs_3：1bit
+表示发送的start同步信号错误。
+（8.7）erresc_3：1bit
+表示逃入错误。
 
 
 
