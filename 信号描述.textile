@@ -10,7 +10,7 @@ intr2
 scanmode：将这个信号拉高表示将控制器配置成扫描链模式。将这个信号拉低，则表示正常模式。
 
 4.PPI信号（Phy-Protocal-Interface）phy协议接口信号
-带有D-PHY的接口clock lane遵循PPI协议。这个协议有4个信号，我们分别来描述这四个信号。
+带有D-PHY clock lane的接口，且遵循PPI协议。这个协议有4个信号，我们分别来描述这四个信号。
 （4.1）rxbyteclkhs：1bit
 高速接受字节信号。这个用来在高速接收时钟域同步PPI信号。这个时钟的频率是phy bit rate的八分之一。这是一个输入信号，由D-PHY提供给ip core。我们的ip core电路模块中只是有一个与D-PHY对接的接口（PPI）。
 （4.2）stopstateclk：1bit
@@ -19,6 +19,18 @@ scanmode：将这个信号拉高表示将控制器配置成扫描链模式。将
 这个信号表示时钟线已经进入了超低功耗状态。这个信号没啥事情的时候一直是低，当lane内部检测到stop state的时候（停止状态就要进入低功耗么）会拉高。
 （4.4）rxclkactivehs：1bit
 这个信号表示clock lane在连续接收一个DDR时钟。
+
+5.具有D-PHY data lane0的接口，且遵循PPI协议
+（5.1）rxdatahs_0[7:0]：8bit。高速接受数据。
+bit0会先接受。数据会在rxbyteclkhs的上升沿被发送。
+（5.2）rxvalidhs_0：1bit
+高速接收数据有效。表示lane模块正在从rxdatahs_0数据线传输有效数据到协议层。
+
+
+
+
+
+
 
 
 
