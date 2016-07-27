@@ -1,0 +1,14 @@
+1. IDI（ImageDataInterface）
+这个可以参考DWC_mipi_csi2_host_idi.v
+
+2.中断信号
+intr1
+intr2
+这两个中断是连接在cpu上的，会报给cpu。cpu上的中断信号编号数量是有限的。
+
+3.扫描模式信号
+scanmode：将这个信号拉高表示将控制器配置成扫描链模式。将这个信号拉低，则表示正常模式。
+
+4.PPI信号（Phy-Protocal-Interface）phy协议接口信号
+带有D-PHY的接口clock lane遵循PPI协议。这个协议有4个信号，我们分别来描述这四个信号。
+（4.1）rxbyteclkhs：1bit
