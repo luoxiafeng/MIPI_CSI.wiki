@@ -25,11 +25,14 @@ scanmode：将这个信号拉高表示将控制器配置成扫描链模式。将
 bit0会先接受。数据会在rxbyteclkhs的上升沿被发送。
 （5.2）rxvalidhs_0：1bit
 高速接收数据有效。表示lane模块正在从rxdatahs_0数据线传输有效数据到协议层。
-
-
-
-
-
+（5.3）rxulpsesc_0：1bit
+退出超级低功耗接收模式。这个信号处于激活状态则表示lane的模块已经进入了低功耗状态。在这个信号处于激活状态的时候，lane模块一直处于当前模式，直到检测到一个stop状态。
+（5.4）stopstatedata_0：1bit
+表示lane处于stop状态。这个信号与lane的PPI接口中的任何一个信号都不同步。
+（5.5）errsoths_0：1bit。
+表示发送的start信号错误。
+（5.6）errsotsynchs_0：1bit
+表示发送的
 
 
 
