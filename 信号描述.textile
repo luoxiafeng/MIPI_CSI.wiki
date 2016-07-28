@@ -104,6 +104,11 @@ phy_enable [3]: 表示访问phy_enable信号的bit3，表示使能data lane3.
 11.D-PHY外部信号
 （11.1）AVDD ：1bit 模拟电源信号
 （11.2）VDD ：1bit  数字电源信号
-（11.3）AVDDREF ：1bit 
+（11.3）AVDDREF ：1bit D-PHY参考发生器的模拟电源。
+（11.4）AGND ：1bit D-PHY模拟电源接地回路。
+（11.5）VSS ：1bit  D-PHY数字电源接地回路。
+（11.6）AGNDREF ：1bit D-PHY参考发生器的模拟电源接地回路
+（11.7）REXT：1bit D-PHY外部电阻链接。
+（11.8）REXTV ：1bit  D-PHY外部电阻链接。
 
 
