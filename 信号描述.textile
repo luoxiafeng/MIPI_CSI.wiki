@@ -91,9 +91,17 @@ phy_enable [0]: 表示访问phy_enable信号的bit0，表示使能data lane0.
 phy_enable [1]: 表示访问phy_enable信号的bit1，表示使能data lane1.
 phy_enable [2]: 表示访问phy_enable信号的bit2，表示使能data lane2.
 phy_enable [3]: 表示访问phy_enable信号的bit3，表示使能data lane3.
+（9.2）phy_shutdownz：D-PHY shutdown信号。这个信号直接由寄存器PHY_SHUTDOWN控制。
+（9.3）dphy_rstz：D-PHY reset信号。这个信号直接由寄存器DPHY_RSTZ控制。
 
+10.配置平行端口来对D-PHY进行通用的配置，这些pin被直接映射到寄存器PHY_TST_CRTL0和PHY_TST_CRTL1
+(10.1)TESTDIN[7:0]:8bit。表示D-PHY测试数据输出端口。
+(10.2)TESTDOUT[7:0]:8bit.表示D-PHY测试数据输入端口。
+(10.3)TESTEN:1bit。表示D-PHY测试使能。
+(10.4)TESTCLK：1bi。表示D-PHY测试的时钟信号。
+(10.5)TESTCLR:1bit。表示D-PHY测试clear信号。有效状态为高。
 
-
+11.D-PHY外部信号
 
 
 
