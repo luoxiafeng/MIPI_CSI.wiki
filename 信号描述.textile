@@ -121,8 +121,11 @@ phy_enable [3]: 表示访问phy_enable信号的bit3，表示使能data lane3.
 （11.17）DATAN2 ：1blit D-PHY负极差分数据线收发器输出，2路。
 （11.17）DATAP3 ：1blit D-PHY正极差分数据线收发器输出，3路。
 （11.18）DATAN3 ：1blit D-PHY负极差分数据线收发器输出，3路。
-（11.19）SCANRSTZ ：1bit D-PHY scan模式下的复位信号。低有效。
-
+（11.19）SCANRSTZ：1bit D-PHY scan模式下的复位信号。低有效。
+（11.20）SCANCLK：1bit  D-PHY scan模式的扫描时钟源。
+（11.21）SCANEN ：1bit  D-PHY scan模式使能。
+（11.22）SCANIN ：xbit  D-PHY的scan mode宏定义打开的时候，D-PHY扫描输入的串行数据流
+（11.23）SCANOUT：xbit   
 
 
 
