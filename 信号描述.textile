@@ -108,7 +108,27 @@ phy_enable [3]: 表示访问phy_enable信号的bit3，表示使能data lane3.
 （11.4）AGND ：1bit D-PHY模拟电源接地回路。
 （11.5）VSS ：1bit  D-PHY数字电源接地回路。
 （11.6）AGNDREF ：1bit D-PHY参考发生器的模拟电源接地回路
-（11.7）REXT：1bit D-PHY外部电阻链接。
-（11.8）REXTV ：1bit  D-PHY外部电阻链接。
+（11.7）REXT：1bit D-PHY外部电阻链接。REXT和REXTV在芯片焊盘连接时要短路。
+（11.8）REXTV ：1bit  D-PHY外部电阻链接。REXT和REXTV在芯片焊盘连接时要短路。
+（11.9）CEXT ：1bit D-PHY外部链接来给内部集成的LDO。
+（11.10）CLKP ：1blit  D-PHY正极差分时钟线收发器输出。
+（11.11）CLKN ：1blit  D-PHY负极差分时钟线收发器输出。
+（11.12）DATAP0 ：1blit D-PHY正极差分数据线收发器输出，0路。
+（11.13）DATAN0 ：1blit D-PHY负极差分数据线收发器输出，0路。
+（11.14）DATAP1 ：1blit D-PHY正极差分数据线收发器输出，1路。
+（11.15）DATAN1 ：1blit D-PHY负极差分数据线收发器输出，1路。
+（11.16）DATAP2 ：1blit D-PHY正极差分数据线收发器输出，2路。
+（11.17）DATAN2 ：1blit D-PHY负极差分数据线收发器输出，2路。
+（11.17）DATAP3 ：1blit D-PHY正极差分数据线收发器输出，3路。
+（11.18）DATAN3 ：1blit D-PHY负极差分数据线收发器输出，3路。
+（11.19）SCANRSTZ ：1bit D-PHY scan模式下的复位信号。低有效。
+
+
+
+
+
+
+
+
 
 
