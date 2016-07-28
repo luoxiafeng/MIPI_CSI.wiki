@@ -102,9 +102,8 @@ phy_enable [3]: 表示访问phy_enable信号的bit3，表示使能data lane3.
 (10.5)TESTCLR:1bit。表示D-PHY测试clear信号。有效状态为高。
 
 11.D-PHY外部信号
-
-
-
-
+（11.1）AVDD ：1bit 模拟电源信号
+（11.2）VDD ：1bit  数字电源信号
+（11.3）AVDDREF ：1bit 
 
 
