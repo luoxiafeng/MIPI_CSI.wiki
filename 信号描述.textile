@@ -84,9 +84,13 @@ bit0会先接受。数据会在rxbyteclkhs的上升沿被发送。
 （8.7）erresc_3：1bit
 表示逃入错误。
 
-
-
-
+9.D-PHY控制信号
+（9.1）phy_enable[CSI_N_LANES ]:4bit
+这是D-PHY data lane的使能信号。
+phy_enable [0]: 表示访问phy_enable信号的bit0，表示使能data lane0.
+phy_enable [1]: 表示访问phy_enable信号的bit1，表示使能data lane1.
+phy_enable [2]: 表示访问phy_enable信号的bit2，表示使能data lane2.
+phy_enable [3]: 表示访问phy_enable信号的bit3，表示使能data lane3.
 
 
 
