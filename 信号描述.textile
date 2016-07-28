@@ -125,7 +125,8 @@ phy_enable [3]: 表示访问phy_enable信号的bit3，表示使能data lane3.
 （11.20）SCANCLK：1bit  D-PHY scan模式的扫描时钟源。
 （11.21）SCANEN ：1bit  D-PHY scan模式使能。
 （11.22）SCANIN ：xbit  D-PHY的scan mode宏定义打开的时候，D-PHY扫描输入的串行数据流
-（11.23）SCANOUT：xbit   
+（11.23）SCANOUT：xbit  D-PHY的scan mode宏定义打开的时候，D-PHY扫描输出串行数据流输出
+（11.24）cfg_clk：1blit D-PHY的配置时钟，用来对PHY的初始化。也用来退出低功耗模式。
 
 
 
